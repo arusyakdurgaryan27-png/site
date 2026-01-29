@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Аренда спецтехники</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Шрифт Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="#">
+      <img src="images/logo.png" alt="Логотип">
+    </a>
+  </div>
+  <button class="hero-btn" id="scrollToForm">Подать заявку</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="hero-title">Спецтехника в течение 30 минут – без простоев и посредников</h1>
+  <p class="hero-subtitle">10 000+ единиц техники, профессионально, выгодные цены</p>
+  <button class="hero-btn big" id="scrollToForm2">Подать заявку</button>
+  <div class="hero-image">
+    <a href="#">
+      <img src="images/hero.png" alt="">
+    </a>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="tech">
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Экскаватор-погрузчик</p>
+      <p class="tech-price">От 3 000 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech1.png" alt="Экскаватор-погрузчик">
+  </div>
+
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Каток</p>
+      <p class="tech-price">От 2 500 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech2.png" alt="Каток">
+  </div>
+
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Самосвал</p>
+      <p class="tech-price">От 1 500 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech3.png" alt="Самосвал">
+  </div>
+
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Эвакуатор</p>
+      <p class="tech-price">От 1 000 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech4.png" alt="Эвакуатор">
+  </div>
+
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Мини-экскаватор</p>
+      <p class="tech-price">От 2 000 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech5.png" alt="Мини-экскаватор">
+  </div>
+
+  <div class="tech-card" onclick="location.href='index_tech.html'">
+    <div class="tech-info">
+      <p class="tech-name">Экскаватор</p>
+      <p class="tech-price">От 2 700 ₽ за час</p>
+    </div>
+    <img class="tech-img" src="images/tech6.png" alt="Экскаватор">
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section class="order-section" id="orderFormSection">
+  <h2 class="order-title">Подать заявку</h2>
+
+  <form class="order-form" id="orderForm">
+
+    <label>
+      <span>ФИО</span>
+      <input type="text" name="name" required>
+    </label>
+
+    <label>
+      <span>Техника</span>
+      <input type="text" name="tech" required>
+    </label>
+
+    <label>
+      <span>Телефон</span>
+      <input type="tel" name="phone" required>
+    </label>
+
+    <label>
+      <span>ИНН</span>
+      <input type="text" name="inn">
+    </label>
+
+    <label>
+      <span>Комментарий</span>
+      <textarea name="comment"></textarea>
+    </label>
+
+    <button type="submit" class="order-btn">Отправить заявку</button>
+
+  </form>
+</section>
+
+<!-- WORKS -->
+<section class="works-section">
+  <h2 class="works-title">Наши работы</h2>
+
+  <div class="works-grid">
+
+    <div class="work-card" onclick="location.href='index_work.html'">
+      <img src="images/work2.jpg" alt="">
+      <h3>Ул. Бориса Галушкина</h3>
+      <p>Комплексное благоустройство: проектирование объектов, демонтаж ремонтируемых конструкций и покрытий, вывоз строительного мусора, протяжка инженерных коммуникаций, подготовка оснований, укладка дорожного и бортового камня, асфальтирование дорог, укладка тротуарной плитки, устройство освещения территории</p>
+    </div>
+
+    <div class="work-card" onclick="location.href='index_work.html'">
+      <img src="images/work1.jpg" alt="">
+      <h3>Пруд Алтуфьевского района</h3>
+      <p>Комплексное благоустройство: проектирование объектов, демонтаж ремонтируемых конструкций и покрытий, вывоз строительного мусора, протяжка инженерных коммуникаций, подготовка оснований, озеленение территории, укладка тротуарной плитки, подготовка оснований под детские игровые площадки, сборка и монтаж игровых МАФов</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEEDBACK SECTION -->
+<section class="feedback">
+  <h2 class="feedback-title">Отзывы наших клиентов</h2>
+
+  <div class="feedback-grid">
+    <!-- Отзыв 1 -->
+    <div class="feedback-card">
+      <div class="feedback-header">
+        <div class="feedback-icon">
+          <img src="images/icon.png" alt="Пользователь">
+        </div>
+        <div class="feedback-name">Сергей Авдеев</div>
+      </div>
+      <p class="feedback-text">
+        Арендовали экскаватор-погрузчик на неделю для подготовки участка под фундамент. 
+        Техника приехала чистая, ухоженная, без люфтов, всё работало точно как надо. 
+        Оператор аккуратный, без спешки и ошибок, работу сделали раньше срока. 
+        Отдельно отмечу быстрый ответ менеджера - договорились буквально за 10 минут. Отличный сервис.
+      </p>
+    </div>
+
+    <!-- Отзыв 2 -->
+    <div class="feedback-card">
+      <div class="feedback-header">
+        <div class="feedback-icon">
+          <img src="images/icon.png" alt="Пользователь">
+        </div>
+        <div class="feedback-name">Олег Крылов</div>
+      </div>
+      <p class="feedback-text">
+        Брал каток и самосвал для укладки щебня на подъездной дороге. Каток в хорошем состоянии, давление держит, вибрация ровная, не “скачет”. Самосвал подали вовремя, водитель опытный, без проблем проезжал в узкое место. Приятно удивило, что цены не завышены и реально соответствуют качеству техники. Обращусь снова.
+      </p>
+    </div>
+
+    <!-- Отзыв 3 -->
+    <div class="feedback-card">
+      <div class="feedback-header">
+        <div class="feedback-icon">
+          <img src="images/icon.png" alt="Пользователь">
+        </div>
+        <div class="feedback-name">Игорь Шевелев</div>
+      </div>
+      <p class="feedback-text">
+        Пришлось срочно вызвать эвакуатор и взять мини-экскаватор для расчистки после обвала грунта. Приехали быстро, без лишних разговоров сделали своё дело. Мини-экскаватор компактный, манёвренный, прямо то, что нужно в стеснённых условиях. Спасибо за оперативность - такие компании сейчас большая редкость.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- QUESTIONS -->
+<section class="questions">
+  <h2 class="questions-title">Остались вопросы?</h2>
+
+  <div class="questions-form">
+    <input type="text" placeholder="Ваш номер">
+    <button class="questions-btn-dark" onclick="window.location.href='tel:+79261379873'">Позвонить</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div>ООО Мегаполис</div>
+    <a href="tel:+79261379873">+7 (926) 137-98-73</a>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026</span>
+    <a href="#">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById("scrollToForm").onclick = () => {
+  document.getElementById("orderFormSection").scrollIntoView({behavior:"smooth"});
+};
+
+document.getElementById("scrollToForm2").onclick = () => {
+  document.getElementById("orderFormSection").scrollIntoView({behavior:"smooth"});
+};
+
+document.getElementById("orderForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const text = `Заявка с сайта:
+ФИО: ${this.name.value}
+Техника: ${this.tech.value}
+Телефон: ${this.phone.value}
+ИНН: ${this.inn.value}
+Комментарий: ${this.comment.value}`;
+
+  const phone = "79261379873";
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank");
+});
+</script>
+
+</body>
+</html>
